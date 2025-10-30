@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Talen.Id — Marketplace Freelancer Indonesia</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">
+        <span class="brand-logo">💼</span> <span class="brand-text">Talen.Id</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#features">Fitur</a>
+        <a href="#order">Pesan Freelancer</a>
+        <a href="#search">Cari Pelanggan</a>
+        <a href="#payment">Pembayaran</a>
+        <a href="#contact" class="btn btn-outline">Kontak</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Temukan Freelancer &amp; Klien di Indonesia</h1>
+          <p class="lead">Talen.Id menghubungkan talenta digital dengan pelanggan secara aman menggunakan sistem escrow.</p>
+          <div class="hero-ctas">
+            <a class="btn" href="#order">Pesan Freelancer</a>
+            <a class="btn btn-ghost" href="#search">Cari Pelanggan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FITUR -->
+    <section id="features" class="section container">
+      <h2>Fitur Utama</h2>
+      <div class="features-grid">
+        <div class="feature"><h4>💸 Escrow Aman</h4><p>Uang disimpan sementara dan dilepas setelah pekerjaan selesai.</p></div>
+        <div class="feature"><h4>🪪 Verifikasi Pengguna</h4><p>Identitas diverifikasi untuk membangun kepercayaan.</p></div>
+        <div class="feature"><h4>📈 Edukasi Freelancer</h4><p>Pelatihan & webinar agar freelancer terus berkembang.</p></div>
+      </div>
+    </section>
+
+    <!-- PESAN FREELANCER -->
+    <section id="order" class="section alt-bg">
+      <div class="container">
+        <h2>🧑‍💻 Pesan Freelancer</h2>
+        <p>Isi form ini untuk memesan freelancer sesuai kebutuhan Anda.</p>
+        <form id="orderForm" class="card card-form">
+          <label>Nama Anda
+            <input type="text" id="clientName" required placeholder="Nama lengkap">
+          </label>
+          <label>Jenis Proyek
+            <input type="text" id="projectType" required placeholder="Contoh: Desain Logo, Website, Editing Video">
+          </label>
+          <label>Deskripsi Pekerjaan
+            <textarea id="projectDesc" rows="4" required placeholder="Jelaskan detail proyek Anda..."></textarea>
+          </label>
+          <label>Anggaran (Rp)
+            <input type="number" id="budget" required placeholder="cth: 500000">
+          </label>
+          <button type="submit" class="btn">Kirim Permintaan</button>
+          <p class="note">Freelancer akan menerima notifikasi & dapat menawarkan jasa mereka.</p>
+        </form>
+        <div id="orderResult" class="result-box"></div>
+      </div>
+    </section>
+
+    <!-- CARI PELANGGAN -->
+    <section id="search" class="section container">
+      <h2>👥 Cari Pelanggan</h2>
+      <p>Freelancer dapat melihat daftar proyek yang telah diposting klien dan menawarkan jasa.</p>
+      <div id="projectList" class="list-box"></div>
+    </section>
+
+    <!-- PEMBAYARAN -->
+    <section id="payment" class="section alt-bg">
+      <div class="container">
+        <h2>💳 Proses Pembayaran</h2>
+        <p>Simulasi sederhana pembayaran melalui sistem escrow aman.</p>
+        <form id="paymentForm" class="card card-form">
+          <label>Nama Klien
+            <input type="text" id="payClient" required placeholder="Nama pengirim">
+          </label>
+          <label>Nama Freelancer
+            <input type="text" id="payFreelancer" required placeholder="Nama penerima">
+          </label>
+          <label>Nominal (Rp)
+            <input type="number" id="payAmount" required placeholder="cth: 500000">
+          </label>
+          <button type="submit" class="btn">Proses Pembayaran</button>
+        </form>
+        <div id="paymentResult" class="result-box"></div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="contact" class="section container">
+      <h2>Kontak Kami</h2>
+      <p>SMK Negeri 2 Surabaya | info@talen.id</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Talen.Id • Freelance Platform Indonesia</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
